@@ -1,0 +1,51 @@
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environments
+.venv/
+venv/
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+
+# Project artifacts
+results/
+
+# Large local data artifacts
+data/**/*.h5ad
+data/**/*.h5
+data/**/*.mtx
+data/**/*.mtx.gz
+
+# Colon atlas dataset build artifacts
+data/colon_atlas/colon_atlas.h5ad
+data/colon_atlas/colon_atlas*.h5ad
+data/colon_atlas/colon_atlas*.h5
+
+# Temporary files
+*.tmp
+*.log
+/data
+build_colon_atlas_h5ad.py

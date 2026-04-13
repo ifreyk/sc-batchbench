@@ -1,0 +1,29 @@
+[project]
+name = "sc-batchbench"
+version = "0.1.0"
+description = "Single-cell batch-correction benchmarking pipeline."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "anndata",
+  "matplotlib",
+  "numpy",
+  "pandas",
+  "scanpy",
+  "scikit-learn",
+  "scipy",
+]
+
+[project.optional-dependencies]
+integration = [
+  "bbknn",
+  "harmonypy",
+  "scanorama",
+]
+metrics = [
+  "scib",
+  "scib-metrics",
+]
+
+[tool.uv]
+default-groups = []
